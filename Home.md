@@ -1,6 +1,6 @@
-# RxJa（UV-K1 受信専用・日本語化ファーム）の使い方
+# UVK1-RxJa（UV-K1 受信専用・日本語化ファーム）の使い方
 
-RxJa は、Quansheng **UV-K1** / **UV-K5 V3**（マイコン PY32F071 の機種）用の、**受信専用**で**日本語表示**のファームウェアです。人気の改造ファーム [F4HWN Fusion v6.0.0](https://github.com/armel/uv-k1-k5v3-firmware-custom) をもとにして、次の 2 つを加えています。
+UVK1-RxJa（以下 RxJa）は、Quansheng **UV-K1** / **UV-K5 V3**（マイコン PY32F071 の機種）用の、**受信専用**で**日本語表示**のファームウェアです。人気の改造ファーム [F4HWN Fusion v6.0.0](https://github.com/armel/uv-k1-k5v3-firmware-custom) をもとにして、次の 2 つを加えています。
 
 - **送信できないようにしてある**（PTT を押しても電波は出ません）
 - **メニューやメッセージを日本語で表示する**（漢字・かな・半角カナ）
@@ -46,6 +46,6 @@ RxJa は、Quansheng **UV-K1** / **UV-K5 V3**（マイコン PY32F071 の機種�
 
 ## 版について
 
-このWikiは **RxJa v0.1.0**（2026-09-28 公開、F4HWN Fusion v6.0.0 ベース）に合わせて書いています。ファイルは [Releases](https://github.com/dosei/uvk1-japanese/releases) からダウンロードできます。
+このWikiは **UVK1-RxJa v0.1.1**（F4HWN Fusion v6.0.0 ベース）に合わせて書いています。ファイルは [Releases](https://github.com/dosei/uvk1-japanese/releases) からダウンロードできます。
 
 操作の多くは元の F4HWN と同じです。英語でよければ [F4HWN の Wiki](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki) にも詳しい説明があります（ただし送信関係の説明は RxJa には当てはまりません）。
