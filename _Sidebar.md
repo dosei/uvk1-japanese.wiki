@@ -24,7 +24,7 @@
 
 ## パソコン
 
-* [[UV Studio|UV-Studio]]
+* [[RxJa Tools・UV Studio|UV-Studio]]
 * [[CHIRP]]
 * [[マルチブート]]
 
