@@ -25,6 +25,7 @@
 ## パソコン
 
 * [[RxJa Tools・UV Studio|UV-Studio]]
+* [[メモリーチャンネル]]
 * [[CHIRP]]
 * [[マルチブート]]
 
