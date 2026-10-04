@@ -8,7 +8,7 @@ UVK1-RxJa（以下 RxJa）は、Quansheng **UV-K1** / **UV-K1(8)** / **UV-K5 V3*
 このWikiでは、書き込み方から毎日の操作、メニュー全 53 項目の意味、困ったときの対処までを説明します。
 
 > [!WARNING]
-> **未検証版です。** 作者はまだ実機を持っておらず、RxJa は実機で一度も動かしていません（ビルドとパソコン上のシミュレーションでの確認のみ）。書き込みは完全に自己責任です。最悪の場合、無線機が起動しなくなります。
+> v1.0.0 は、作者の UV-K1 で書き込み・日本語の表示・受信を確かめた版です。それでも、ファームの書き込みは自己責任でお願いします。最悪の場合、無線機が起動しなくなります。
 > 書き込んだら、**まず校正データのバックアップ**をとってください（[[ファームの書き込み]] で説明します）。
 
 > [!IMPORTANT]
@@ -48,6 +48,6 @@ UVK1-RxJa（以下 RxJa）は、Quansheng **UV-K1** / **UV-K1(8)** / **UV-K5 V3*
 
 ## 版について
 
-このWikiは **UVK1-RxJa v0.1.3**（F4HWN Fusion v6.0.0 ベース）に合わせて書いています。ファイルは [Releases](https://github.com/dosei/uvk1-japanese/releases) からダウンロードできます。
+このWikiは **UVK1-RxJa v1.0.0**（F4HWN Fusion v6.0.0 ベース）に合わせて書いています。ファイルは [Releases](https://github.com/dosei/uvk1-japanese/releases) からダウンロードできます。
 
 操作の多くは元の F4HWN と同じです。英語でよければ [F4HWN の Wiki](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki) にも詳しい説明があります（ただし送信関係の説明は RxJa には当てはまりません）。
