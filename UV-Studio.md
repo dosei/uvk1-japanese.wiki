@@ -3,7 +3,7 @@
 [UV Studio](https://armel.github.io/uvstudio/) は、F4HWN の作者 Armel（F4HWN）さんが公開している、ブラウザだけで動くツールです。インストールもアカウントも要りません。
 
 > [!TIP]
-> **RxJa では、UV Studio を RxJa 用に改変した「[RxJa Tools](https://dosei.github.io/uvk1-japanese/)」（正式名 UVK1-RxJa Tools）をおすすめします。**
+> **RxJa では、UV Studio を RxJa 用に改変した「[RxJa Tools](https://dosei.github.io/uvk1-japanese/tools/)」（正式名 UVK1-RxJa Tools）をおすすめします。**
 >
 > - UV Studio の機能はほぼそのままで、画面は**日本語**です（最初から日本語。英語にも切り替えられます）。
 > - 「ファーム書き込み」の一覧に **RxJa** があり、選ぶだけで書き込めます（Releases からファイルをダウンロードしなくてよい）。
@@ -138,7 +138,7 @@ RxJa Tools では「ファームスロット」です。一覧に RxJa もあり
 
 ## 関連ページ
 
-- [RxJa Tools](https://dosei.github.io/uvk1-japanese/)
+- [RxJa Tools](https://dosei.github.io/uvk1-japanese/tools/)
 - [F4HWN Wiki の UV Studio の説明（英語）](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki/UV-Studio)
 - [[ファームの書き込み]]
 - [[日本語データの転送]]
