@@ -1,56 +1,46 @@
-# UVK1-RxJa（UV-K1 受信専用・日本語化ファーム）の使い方
-
-UVK1-RxJa（以下 RxJa）は、Quansheng **UV-K1** / **UV-K1(8)** / **UV-K5 V3** / **UV-K5(8) V3**（マイコン PY32F071 の機種。→ [[はじめに#対応機種]]）用の、**受信専用**で**日本語表示**のファームウェアです。人気の改造ファーム [F4HWN Fusion v6.1.0](https://github.com/armel/uv-k1-k5v3-firmware-custom) をもとにして、次の 2 つを加えています。
-
-- **送信できないようにしてある**（PTT を押しても電波は出ません）
-- **メニューやメッセージを日本語で表示する**（漢字・かな・半角カナ）
-
-このWikiでは、書き込み方から毎日の操作、メニュー全 53 項目の意味、困ったときの対処までを説明します。
-
-> [!WARNING]
-> v1.2.0 は、作者の UV-K1 で書き込み・日本語の表示・受信・日本語のチャンネル名を確かめた版です。それでも、ファームの書き込みは自己責任でお願いします。最悪の場合、無線機が起動しなくなります。
-> 書き込んだら、**まず校正データのバックアップ**をとってください（[[ファームの書き込み]] で説明します）。
+# UVK1-RxJa の説明書は移転しました
 
 > [!IMPORTANT]
-> 技適のない無線機から電波を出すのは電波法違反です。RxJa は送信を止めますが、それで無線機が技適を取ったことにはなりません。**受信だけ**で使ってください。
+> **この Wiki は移転しました。** UVK1-RxJa の説明書は、いまは **[https://dosei.github.io/uvk1-japanese/](https://dosei.github.io/uvk1-japanese/)** で公開しています（検索エンジンにも載ります）。この Wiki はもう更新しません。
 
-## はじめて使う人は、この順に読んでください
+ファームの書き込みなどをするブラウザのツール（RxJa Tools）は [https://dosei.github.io/uvk1-japanese/tools/](https://dosei.github.io/uvk1-japanese/tools/) です。
 
-1. [[はじめに]] — 必要なもの、全体の流れ
-2. [[ファームの書き込み]] — [RxJa Tools](https://dosei.github.io/uvk1-japanese/tools/) でファームと日本語データを書き込む／校正データのバックアップ
-3. [[日本語データの転送]] — 日本語フォントと訳を本体に送る（ふつうは 2 で自動で入ります。後から書く・書き直すときに）
-4. [[簡単操作チートシート]] — まずはこれだけ。チャンネルを選んで聞く使い方を絵で
-5. [[画面の見かた]]、[[キー操作]]、[[受信モード]] — 基本の使い方
-6. [[メニュー一覧]] — 設定項目 53 個すべての説明
+## 新しい説明書の目次
 
-## ページ一覧
+* [ホーム](https://dosei.github.io/uvk1-japanese/)
 
-| 分類 | ページ | 内容 |
-|---|---|---|
-| 準備 | [[はじめに]] | 必要なもの、RxJa でできること・できないこと |
-| | [[ファームの書き込み]] | DFU モード、RxJa Tools での書き込み（日本語データも自動）、校正データのバックアップ |
-| | [[日本語データの転送]] | `ja_res.bin` を RxJa Tools の「日本語データ」の画面か `upload.py` で本体に送る |
-| 基本 | [[簡単操作チートシート]] | チャンネルを選んで聞くだけの、絵入りの早見表 |
-| | [[画面の見かた]] | 待ち受け画面・ステータスバー・起動画面 |
-| | [[キー操作]] | 前面キー・F キーとの組み合わせ・長押し・サイドキー |
-| | [[受信モード]] | 周波数モード（VFO）・チャンネルモード（MR）・プリセット・FM ラジオの使い分け |
-| | [[メニュー一覧]] | 全 53 項目（日本語名・英語名・選択肢・説明）と、メニューの操作・初期化 |
-| 機能 | [[スキャン]] | 周波数スキャン、メモリースキャン、スキャンリスト、優先スキャン、範囲スキャン、プリセット |
-| | [[スペクトラム]] | バンドスコープ（スペクトラムアナライザ） |
-| | [[FMラジオ]] | FM 放送（64〜108MHz）の受信 |
-| | [[受信ログ]] | 受信した記録を見る |
-| パソコン | [[UV-Studio]] | ブラウザで使う書き込み・バックアップ・画面ミラーのツール（RxJa Tools と本家 UV Studio） |
-| | [[メモリーチャンネル]] | RxJa Tools でチャンネルを読み書き・編集（日本語の名前も）、CSV、日本(関西中心)のよくある周波数 |
-| | [[CHIRP]] | チャンネルをパソコンで編集する |
-| | [[マルチブート]] | 複数のファームを切り替えて使う |
-| その他 | [[本体の仕様]] | 受信できる周波数・画面・メモリーの量・電池・大きさ・中の部品 |
-| | [[受信専用のしくみ]] | どうやって送信を止めているか |
-| | [[訳語の変更とビルド]] | 訳を自分で直す・ファームを自分でビルドする（開発者向け） |
-| | [[トラブルシューティング]] | うまくいかないとき・よくある質問 |
-| | [[純正ファームに戻す]] | 元の Quansheng ファームに戻す方法 |
+### 準備
 
-## 版について
+* [はじめに](https://dosei.github.io/uvk1-japanese/docs/%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB.html)
+* [ファームの書き込み](https://dosei.github.io/uvk1-japanese/docs/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AE%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF.html)
+* [日本語データの転送](https://dosei.github.io/uvk1-japanese/docs/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%BB%A2%E9%80%81.html)
 
-このWikiは **UVK1-RxJa v1.2.0**（F4HWN Fusion v6.1.0 ベース）に合わせて書いています。ファイルは [Releases](https://github.com/dosei/uvk1-japanese/releases) からダウンロードできます。
+### 基本
 
-操作の多くは元の F4HWN と同じです。英語でよければ [F4HWN の Wiki](https://github.com/armel/uv-k1-k5v3-firmware-custom/wiki) にも詳しい説明があります（ただし送信関係の説明は RxJa には当てはまりません）。
+* [簡単操作チートシート](https://dosei.github.io/uvk1-japanese/docs/%E7%B0%A1%E5%8D%98%E6%93%8D%E4%BD%9C%E3%83%81%E3%83%BC%E3%83%88%E3%82%B7%E3%83%BC%E3%83%88.html)
+* [画面の見かた](https://dosei.github.io/uvk1-japanese/docs/%E7%94%BB%E9%9D%A2%E3%81%AE%E8%A6%8B%E3%81%8B%E3%81%9F.html)
+* [キー操作](https://dosei.github.io/uvk1-japanese/docs/%E3%82%AD%E3%83%BC%E6%93%8D%E4%BD%9C.html)
+* [受信モード](https://dosei.github.io/uvk1-japanese/docs/%E5%8F%97%E4%BF%A1%E3%83%A2%E3%83%BC%E3%83%89.html)
+* [メニュー一覧](https://dosei.github.io/uvk1-japanese/docs/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E4%B8%80%E8%A6%A7.html)
+
+### 機能
+
+* [スキャン](https://dosei.github.io/uvk1-japanese/docs/%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3.html)
+* [スペクトラム](https://dosei.github.io/uvk1-japanese/docs/%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%88%E3%83%A9%E3%83%A0.html)
+* [FMラジオ](https://dosei.github.io/uvk1-japanese/docs/FM%E3%83%A9%E3%82%B8%E3%82%AA.html)
+* [受信ログ](https://dosei.github.io/uvk1-japanese/docs/%E5%8F%97%E4%BF%A1%E3%83%AD%E3%82%B0.html)
+
+### パソコン
+
+* [RxJa Tools・UV Studio](https://dosei.github.io/uvk1-japanese/docs/UV-Studio.html)
+* [メモリーチャンネル](https://dosei.github.io/uvk1-japanese/docs/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB.html)
+* [CHIRP](https://dosei.github.io/uvk1-japanese/docs/CHIRP.html)
+* [マルチブート](https://dosei.github.io/uvk1-japanese/docs/%E3%83%9E%E3%83%AB%E3%83%81%E3%83%96%E3%83%BC%E3%83%88.html)
+
+### その他
+
+* [本体の仕様](https://dosei.github.io/uvk1-japanese/docs/%E6%9C%AC%E4%BD%93%E3%81%AE%E4%BB%95%E6%A7%98.html)
+* [受信専用のしくみ](https://dosei.github.io/uvk1-japanese/docs/%E5%8F%97%E4%BF%A1%E5%B0%82%E7%94%A8%E3%81%AE%E3%81%97%E3%81%8F%E3%81%BF.html)
+* [トラブルシューティング](https://dosei.github.io/uvk1-japanese/docs/%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0.html)
+* [純正ファームに戻す](https://dosei.github.io/uvk1-japanese/docs/%E7%B4%94%E6%AD%A3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%81%AB%E6%88%BB%E3%81%99.html)
+* [訳語の変更とビルド](https://dosei.github.io/uvk1-japanese/docs/%E8%A8%B3%E8%AA%9E%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%A8%E3%83%93%E3%83%AB%E3%83%89.html)
